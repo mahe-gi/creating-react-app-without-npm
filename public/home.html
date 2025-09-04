@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- react -->
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <!-- react DOM  -->
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+    <!-- babel compiler to compile  -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel">
+      /* 
+      //React upto 17x version
+      ReactDOM.render("Welcome to React here", document.getElementById("root")); // ReactDOM.render is no longer supported in React 18.
+      */
+
+      // react 18 on words we create like below
+      const root = ReactDOM.createRoot(document.getElementById("root"));
+      root.render("Welcome to react");
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- no script is a html element used to check the status of javascript in
+      browser -->
+    <noscript>Unable to load javascript check browser</noscript>
+  </body>
+</html>
